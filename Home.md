@@ -1,7 +1,7 @@
 #Infinite Runner
 
 ###Objective:
-You are a shopper and it's Black Friday! Darn these long lines! Run and find your way to the cashiers by sprinting and ducking through the customers! Beware: if you run into one, they won't be very happy!
+You are a shopper and it's Black Friday! Who needs to wait on a line? Run and find your way to the cashiers by sprinting and ducking through the customers! Beware: if you run into one, they won't be very happy!
 
 ###Gameplay Mechanics:
 Core Loop: 
